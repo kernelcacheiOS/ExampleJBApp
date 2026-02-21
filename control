@@ -1,0 +1,8 @@
+Package: com.yourcompany.examplejbapp
+Name: ExampleJBApp
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: An awesome application!
+Maintainer: yourname
+Author: yourname
+Section: Utilities
